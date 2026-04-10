@@ -1,0 +1,5 @@
+com/example/rfsignal/model/SignalHistory.class
+com/example/rfsignal/controller/SignalController.class
+com/example/rfsignal/service/SignalService.class
+com/example/rfsignal/repository/SignalHistoryRepository.class
+com/example/rfsignal/RfsignalApplication.class

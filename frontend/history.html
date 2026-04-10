@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signal History - RF Signal Detector</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">🌊 RF Detector</h1>
+            <div class="nav-links">
+                <a href="index.html">Predict</a>
+                <a href="history.html" class="active">History</a>
+                <a href="dataset.html">Dataset</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="hero-section">
+            <h1 class="title">📈 Signal History</h1>
+            <p class="subtitle">View and analyze past predictions</p>
+        </div>
+
+        <div class="history-wrapper">
+            <div class="table-wrapper">
+                <table id="historyTable" class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Frequency</th>
+                            <th>Signal Strength</th>
+                            <th>Noise</th>
+                            <th>Type</th>
+                            <th>Alert</th>
+                            <th>Timestamp</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+
+            <div class="charts-section">
+                <div class="chart-card">
+                    <h3>Noise Distribution</h3>
+                    <canvas id="noiseChart"></canvas>
+                </div>
+                <div class="chart-card">
+                    <h3>Signal Strength Distribution</h3>
+                    <canvas id="strengthChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/history.js?v=2"></script>
+</body>
+</html>

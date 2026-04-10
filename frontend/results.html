@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Results - RF Signal Detector</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">🌊 RF Detector</h1>
+            <div class="nav-links">
+                <a href="index.html">Predict</a>
+                <a href="history.html">History</a>
+                <a href="dataset.html">Dataset</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="results-wrapper">
+            <h1 class="title">✨ Prediction Results</h1>
+            
+            <div class="results-grid">
+                <!-- Input Wavelength Card -->
+                <div class="wavelength-card input-card">
+                    <div class="card-header">
+                        <h2>📥 Input Signal</h2>
+                        <p class="card-subtitle">Your parameters</p>
+                    </div>
+                    <div class="wavelength-display" id="inputWavelength">
+                        <canvas class="wave-visualization" id="inputWave" width="300" height="100"></canvas>
+                        <h3>Input Wavelength</h3>
+                        <p class="wavelength-value" id="inputWavelengthValue">--</p>
+                    </div>
+                    <div class="input-params" id="inputParams"></div>
+                </div>
+
+                <!-- Arrow -->
+                <div class="arrow-section">
+                    <div class="arrow">→</div>
+                    <p>ML Processing</p>
+                </div>
+
+                <!-- Matched Wavelength Card -->
+                <div class="wavelength-card output-card">
+                    <div class="card-header">
+                        <h2>📤 Matched Signal</h2>
+                        <p class="card-subtitle">Classification result</p>
+                    </div>
+                    <div class="wavelength-display" id="outputWavelength">
+                        <canvas class="wave-visualization" id="outputWave" width="300" height="100"></canvas>
+                        <h3>Matched Wavelength</h3>
+                        <p class="wavelength-value" id="outputWavelengthValue">--</p>
+                    </div>
+                    <div class="output-info" id="outputInfo"></div>
+                </div>
+            </div>
+
+            <!-- Prediction Details -->
+            <div class="prediction-details">
+                <div class="detail-card signal-type">
+                    <h3>🎯 Signal Type</h3>
+                    <p id="signalType" class="detail-value">--</p>
+                </div>
+
+                <div class="detail-card confidence">
+                    <h3>📈 Confidence</h3>
+                    <div class="confidence-bar">
+                        <div id="confidenceBar" class="bar-fill" style="width: 0%"></div>
+                    </div>
+                    <p id="confidenceText" class="detail-value">0%</p>
+                </div>
+
+                <div class="detail-card alert">
+                    <h3>⚠️ Alert Level</h3>
+                    <p id="alertLevel" class="detail-value">--</p>
+                </div>
+
+                <div class="detail-card reason">
+                    <h3>📝 Analysis</h3>
+                    <p id="reason" class="detail-value">--</p>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <button class="btn-primary" onclick="window.location.href='index.html'">← New Prediction</button>
+                <button class="btn-secondary" onclick="downloadResults()">⬇️ Download Results</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/results.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dataset View - RF Signal Detector</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">🌊 RF Detector</h1>
+            <div class="nav-links">
+                <a href="index.html">Predict</a>
+                <a href="history.html">History</a>
+                <a href="dataset.html" class="active">Dataset</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="hero-section">
+            <h1 class="title">📊 Training Dataset</h1>
+            <p class="subtitle">View and download the ML training data</p>
+        </div>
+
+        <div class="dataset-wrapper">
+            <button id="downloadBtn" class="btn-primary">⬇️ Download CSV</button>
+            <div class="table-wrapper">
+                <table id="datasetTable" class="data-table">
+                    <thead></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <script src="js/dataset.js"></script>
+</body>
+</html>

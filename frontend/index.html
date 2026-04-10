@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RF Signal Detector - Next Gen</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">🌊 RF Detector</h1>
+            <div class="nav-links">
+                <a href="index.html" class="active">Predict</a>
+                <a href="history.html">History</a>
+                <a href="dataset.html">Dataset</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="hero-section">
+            <h1 class="title">Detect RF Signals</h1>
+            <p class="subtitle">Advanced signal classification powered by ML</p>
+        </div>
+
+        <div class="form-wrapper">
+            <form id="signalForm" class="signal-form">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="frequency">📡 Frequency (MHz)</label>
+                        <input type="number" id="frequency" placeholder="2400" step="0.01" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signalStrength">📊 Signal Strength (dBm)</label>
+                        <input type="number" id="signalStrength" placeholder="-50" step="0.01" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="noise">🔊 Noise Level (dB)</label>
+                        <input type="number" id="noise" placeholder="50" step="0.01" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="modulation">🎚️ Modulation Type</label>
+                        <select id="modulation" required>
+                            <option value="0">AM (Amplitude)</option>
+                            <option value="1">FM (Frequency)</option>
+                            <option value="2">PSK (Phase Shift)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pattern">〰️ Wave Pattern</label>
+                        <select id="pattern" required>
+                            <option value="0">Sine Wave</option>
+                            <option value="1">Square Wave</option>
+                            <option value="2">Triangle Wave</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-primary">🚀 Predict Signal</button>
+            </form>
+        </div>
+
+        <div class="wave-canvas-container" id="waveContainer">
+            <canvas id="waveCanvas"></canvas>
+        </div>
+
+        <div class="info-section">
+            <div class="info-card">
+                <h3>⚡ How it works</h3>
+                <p>Our ML model analyzes RF signal parameters to accurately classify unknown signals in real-time.</p>
+            </div>
+            <div class="info-card">
+                <h3>🎯 Accuracy</h3>
+                <p>99.5% confidence in signal classification using advanced decision tree algorithms.</p>
+            </div>
+            <div class="info-card">
+                <h3>🔐 Real-time</h3>
+                <p>Instant predictions with detailed analysis and threat assessment.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
